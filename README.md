@@ -110,7 +110,7 @@ flutter test
 - [x] README in this folder
 - [x] README.pdf with screenshots
 - [x] Public GitHub link
-- [ ] ZIP package for D2L upload
+- [x] ZIP package for D2L upload
 
 ## GitHub
 

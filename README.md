@@ -108,12 +108,19 @@ flutter test
 
 - [x] Flutter source project
 - [x] README in this folder
-- [ ] README.pdf with screenshots
-- [ ] Public GitHub link
+- [x] README.pdf with screenshots
+- [x] Public GitHub link
 - [ ] ZIP package for D2L upload
+
+## GitHub
+
+Public repository link:
+
+`https://github.com/achenachena/challenge-1-group5-iq-test`
 
 ## Notes
 
 - The app does **not** use a backend or database. Questions are stored in a local in-memory list.
 - The layout was kept simple enough to explain during the Zoom demo, but polished enough to match the challenge grading categories.
-- Before final upload, add the real teammate names and the GitHub repo link in both `README.md` and `README.pdf`.
+- `home-desktop.png` and `home-mobile.png` were generated from the running app and can be used as submission screenshots.
+- Before final upload, replace the teammate placeholders with the real group member names.
